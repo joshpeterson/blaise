@@ -1,1 +1,1 @@
-<a href="/{{ include.name }}/"><code> {{ include.name }}</code></a>
+<a href="{{ include.name | prepend: '/' | append: '/' | relative_url }}"><code> {{ include.name }}</code></a>
